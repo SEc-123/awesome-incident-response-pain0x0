@@ -77,6 +77,7 @@ A curated list of tools and resources for security incident response, aimed to h
 * [Cold Disk Quick Response](https://github.com/rough007/CDQR) - uses a streamlined list of parsers to quickly analyze a forenisic image file (dd, E01, .vmdk, etc) and output nine reports
 * [ir-rescue](https://github.com/diogo-fernan/ir-rescue) - *ir-rescue* is a Windows Batch script and a Unix Bash script to comprehensively collect host forensic data during incident response.
 * [Live Response Collection](https://www.brimorlabs.com/tools/) - The Live Response collection by BriMor Labs is an automated tool that collects volatile data from Windows, OSX, and *nix based operating systems
+* [Open Investigator](https://github.com/SEc-123/open-investigator) - Apache-2.0 local AI server investigation CLI for first-pass Linux and Windows incident response. It uses sealed read-only tools to collect evidence and writes evidence.jsonl, commands.log, report.json, and report.md without remediation authority.
 
 ### Incident Management
 
